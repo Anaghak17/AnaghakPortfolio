@@ -1,613 +1,439 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Anagha K | Software Engineer &amp; WordPress Developer</title>
-  <meta name="description" content="Anagha K – Software Engineer and freelance web developer specialising in custom WordPress themes, PHP, React and pixel-perfect Figma-to-code builds." />
-
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
-
-  <!-- Icons + scroll animations -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
-
-  <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+  />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+<link src="script.js"></script>
+<!-- AOS JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
 </head>
 <body>
-
-  <!-- Preloader -->
-  <div class="preloader" id="preloader">
-    <div class="loader-logo">A<span>K</span></div>
-  </div>
-
-  <!-- Scroll progress -->
-  <div class="scroll-progress" id="scrollProgress"></div>
-
-  <!-- ================= HEADER ================= -->
-  <header class="header" id="header">
-    <div class="container nav-container">
-      <a href="#home" class="logo">Anagha<span>.</span></a>
-
-      <nav class="nav" id="nav">
-        <a href="#home" class="nav-link active">Home</a>
-        <a href="#about" class="nav-link">About</a>
-        <a href="#skills" class="nav-link">Skills</a>
-        <a href="#portfolio" class="nav-link">Portfolio</a>
-        <a href="#experience" class="nav-link">Experience</a>
-        <a href="#education" class="nav-link">Education</a>
-        <a href="#ContactMe" class="nav-link nav-cta">Hire Me</a>
-      </nav>
-
-      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </header>
-
-  <!-- ================= HERO ================= -->
-  <section class="hero" id="home">
-    <div class="blob blob-1"></div>
-    <div class="blob blob-2"></div>
-    <div class="blob blob-3"></div>
-    <div class="grid-overlay"></div>
-
-    <div class="container hero-container">
-      <div class="hero-content">
-        <div class="hero-badge" data-aos="fade-down">
-          <span class="pulse-dot"></span> Available for freelance projects
-        </div>
-
-        <h1 class="hero-title" data-aos="fade-up" data-aos-delay="100">
-          Hi, I'm <span class="gradient-text">Anagha K</span>
-        </h1>
-
-        <h2 class="hero-subtitle" data-aos="fade-up" data-aos-delay="200">
-          <span class="typed" id="typed"></span><span class="caret">|</span>
-        </h2>
-
-        <p class="hero-text" data-aos="fade-up" data-aos-delay="300">
-          I turn Figma designs into fast, pixel-perfect, responsive websites — custom WordPress themes,
-          PHP and React — for agencies and businesses in India, Australia and the UK.
-        </p>
-
-        <div class="hero-buttons" data-aos="fade-up" data-aos-delay="400">
-          <a href="#ContactMe" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i> Contact Me</a>
-          <a href="images/Anagha-K-Resume.pdf" class="btn btn-outline" target="_blank"><i class="fa-solid fa-download"></i> Download CV</a>
-        </div>
-
-        <div class="hero-stats" data-aos="fade-up" data-aos-delay="500">
-          <div class="stat">
-            <div class="stat-number"><span class="counter" data-target="3">0</span>+</div>
-            <div class="stat-label">Years Experience</div>
-          </div>
-          <div class="stat">
-            <div class="stat-number"><span class="counter" data-target="20">0</span>+</div>
-            <div class="stat-label">Websites Delivered</div>
-          </div>
-          <div class="stat">
-            <div class="stat-number"><span class="counter" data-target="3">0</span></div>
-            <div class="stat-label">Countries Served</div>
-          </div>
-        </div>
-      </div>
-
-      <div class="hero-visual" data-aos="zoom-in" data-aos-delay="300">
-        <div class="hero-img-ring">
-          <img src="images/20250518_180855.jpg" alt="Anagha K" class="hero-img" />
-        </div>
-        <div class="floating-badge fb-1"><i class="fa-brands fa-wordpress"></i> WordPress</div>
-        <div class="floating-badge fb-2"><i class="fa-brands fa-react"></i> React</div>
-        <div class="floating-badge fb-3"><i class="fa-brands fa-figma"></i> Figma → Code</div>
-      </div>
-    </div>
-
-    <a href="#about" class="scroll-down" aria-label="Scroll down"><span></span></a>
-  </section>
-
-  <!-- Tech marquee -->
-  <div class="marquee">
-    <div class="marquee-track">
-      <span>WordPress</span><i class="fa-solid fa-star"></i>
-      <span>PHP</span><i class="fa-solid fa-star"></i>
-      <span>React</span><i class="fa-solid fa-star"></i>
-      <span>JavaScript</span><i class="fa-solid fa-star"></i>
-      <span>Figma to Code</span><i class="fa-solid fa-star"></i>
-      <span>Gravity Forms</span><i class="fa-solid fa-star"></i>
-      <span>n8n Automation</span><i class="fa-solid fa-star"></i>
-      <span>AWS</span><i class="fa-solid fa-star"></i>
-      <!-- duplicate for seamless loop -->
-      <span>WordPress</span><i class="fa-solid fa-star"></i>
-      <span>PHP</span><i class="fa-solid fa-star"></i>
-      <span>React</span><i class="fa-solid fa-star"></i>
-      <span>JavaScript</span><i class="fa-solid fa-star"></i>
-      <span>Figma to Code</span><i class="fa-solid fa-star"></i>
-      <span>Gravity Forms</span><i class="fa-solid fa-star"></i>
-      <span>n8n Automation</span><i class="fa-solid fa-star"></i>
-      <span>AWS</span><i class="fa-solid fa-star"></i>
-    </div>
-  </div>
-
-  <!-- ================= ABOUT ================= -->
-  <section class="section about" id="about">
+    <div id="header-placeholder"></div>
+   <div class="hero">
     <div class="container">
-      <div class="section-head" data-aos="fade-up">
-        <span class="section-tag">Get to know me</span>
-        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
-      </div>
-
-      <div class="about-grid">
-        <div class="about-image" data-aos="fade-right">
-          <div class="about-img-frame">
-            <img src="images/20250518_180855.jpg" alt="Anagha K" />
-          </div>
-          <div class="exp-card">
-            <span class="exp-number">3+</span>
-            <span class="exp-text">Years of<br />Experience</span>
-          </div>
-        </div>
-
-        <div class="about-content" data-aos="fade-left">
-          <h3>Software Engineer &amp; Freelance Web Developer</h3>
-          <p>
-            I'm a passionate, detail-oriented Software Engineer specialising in front-end technologies and modern
-            web development. I hold a <strong>BCA and MCA from Kannur University</strong> and build responsive,
-            user-friendly and scalable websites using HTML, CSS, JavaScript, React, WordPress and PHP.
-          </p>
-          <p>
-            Today I work as a <strong>freelance web developer</strong>, partnering with agencies and clients to
-            hand-code custom WordPress themes straight from Figma — no page builders, pixel-level accuracy, clean
-            reusable components. Recent work includes websites for Australian businesses like
-            <strong>Mobile Framing, Protek Shutters &amp; Blinds, Australian Window Covering and Ozroller</strong>.
-          </p>
-          <p>
-            Before freelancing I was a Software Engineer at <strong>Nuventure Connect</strong>, a Junior Software
-            Developer at <strong>Cloud Echo Systems</strong>, and a Python/Django intern at
-            <strong>iROID Technologies</strong>. I'm also certified in AI automation with n8n, and my long-term
-            goal is to grow into a full-stack role.
-          </p>
-
-          <div class="about-highlights">
-            <div class="highlight"><i class="fa-solid fa-code"></i><span>Clean, maintainable code</span></div>
-            <div class="highlight"><i class="fa-solid fa-mobile-screen"></i><span>Fully responsive builds</span></div>
-            <div class="highlight"><i class="fa-solid fa-gauge-high"></i><span>Performance focused</span></div>
-            <div class="highlight"><i class="fa-solid fa-pen-ruler"></i><span>Pixel-perfect Figma to code</span></div>
-          </div>
-
-          <a href="#ContactMe" class="btn btn-primary">Let's Work Together <i class="fa-solid fa-arrow-right"></i></a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= SKILLS ================= -->
-  <section class="section skills" id="skills">
-    <div class="container">
-      <div class="section-head" data-aos="fade-up">
-        <span class="section-tag">What I work with</span>
-        <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
-      </div>
-
-      <div class="skills-grid">
-        <div class="skill-card" data-aos="zoom-in" data-aos-delay="0"><div class="skill-icon"><img src="images/html-5.png" alt="HTML"></div><span>HTML</span></div>
-        <div class="skill-card" data-aos="zoom-in" data-aos-delay="50"><div class="skill-icon"><img src="images/css-3 (1).png" alt="CSS"></div><span>CSS</span></div>
-        <div class="skill-card" data-aos="zoom-in" data-aos-delay="100"><div class="skill-icon"><img src="images/js.png" alt="JavaScript"></div><span>JavaScript</span></div>
-        <div class="skill-card" data-aos="zoom-in" data-aos-delay="150"><div class="skill-icon"><img src="images/react.png" alt="React"></div><span>React JS</span></div>
-        <div class="skill-card" data-aos="zoom-in" data-aos-delay="200"><div class="skill-icon"><img src="images/php.png" alt="PHP"></div><span>PHP</span></div>
-        <div class="skill-card" data-aos="zoom-in" data-aos-delay="250"><div class="skill-icon"><img src="images/wordpress (1).png" alt="WordPress"></div><span>WordPress</span></div>
-        <div class="skill-card" data-aos="zoom-in" data-aos-delay="300"><div class="skill-icon"><img src="images/python.png" alt="Python"></div><span>Python</span></div>
-        <div class="skill-card" data-aos="zoom-in" data-aos-delay="350"><div class="skill-icon"><img src="images/django.png" alt="Django"></div><span>Django</span></div>
-        <div class="skill-card" data-aos="zoom-in" data-aos-delay="0"><div class="skill-icon"><img src="images/mysql.png" alt="MySQL"></div><span>MySQL</span></div>
-        <div class="skill-card" data-aos="zoom-in" data-aos-delay="50"><div class="skill-icon"><img src="images/git (2).png" alt="Git"></div><span>Git</span></div>
-        <div class="skill-card" data-aos="zoom-in" data-aos-delay="100"><div class="skill-icon"><img src="images/figma.png" alt="Figma"></div><span>Figma</span></div>
-        <div class="skill-card" data-aos="zoom-in" data-aos-delay="150"><div class="skill-icon"><img src="images/jira (1).png" alt="Jira"></div><span>Jira</span></div>
-        <div class="skill-card" data-aos="zoom-in" data-aos-delay="200"><div class="skill-icon"><img src="images/Amazon_Web_Services-Logo.wine.png" alt="AWS"></div><span>AWS</span></div>
-        <div class="skill-card" data-aos="zoom-in" data-aos-delay="250"><div class="skill-icon"><img src="images/cms.png" alt="CMS"></div><span>CMS</span></div>
-        <div class="skill-card" data-aos="zoom-in" data-aos-delay="300"><div class="skill-icon"><img src="images/Visual Studio Code (VS Code).png" alt="VS Code"></div><span>VS Code</span></div>
-        <div class="skill-card" data-aos="zoom-in" data-aos-delay="350"><div class="skill-icon icon-fa"><i class="fa-solid fa-robot"></i></div><span>n8n / AI Automation</span></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= PORTFOLIO ================= -->
-  <section class="section portfolio" id="portfolio">
-    <div class="container">
-      <div class="section-head" data-aos="fade-up">
-        <span class="section-tag">Recent work</span>
-        <h2 class="section-title">My <span class="gradient-text">Portfolio</span></h2>
-      </div>
-
-      <div class="filters" data-aos="fade-up">
-        <button class="filter-btn active" data-filter="all">All</button>
-        <button class="filter-btn" data-filter="australia">Australian Clients</button>
-        <button class="filter-btn" data-filter="ecommerce">E-commerce</button>
-        <button class="filter-btn" data-filter="business">Business &amp; Services</button>
-      </div>
-
-      <div class="projects-grid" id="projectsGrid">
-
-        <!-- ===== NEW PROJECTS ===== -->
-        <article class="project-card" data-category="australia">
-          <div class="project-img">
-            <img src="images/mobileframing.png" alt="Mobile Framing website" />
-            <span class="project-badge new">New</span>
-          </div>
-          <div class="project-info">
-            <div class="project-tags"><span>WordPress</span><span>Custom Theme</span><span>🇦🇺</span></div>
-            <h3>Mobile Framing</h3>
-            <p>Australian framing business website, hand-coded as a custom WordPress theme from Figma, with a multi-step "Get a Quote" form (Gravity Forms) including file uploads.</p>
-            <a href="https://mobileframing.com.au/" class="project-link" target="_blank">Visit Site <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="australia">
-          <div class="project-img">
-            <img src="images/australianwindowcovering.png" alt="Australian Window Covering website" />
-            <span class="project-badge new">New</span>
-          </div>
-          <div class="project-info">
-            <div class="project-tags"><span>WordPress</span><span>Lead Gen</span><span>🇦🇺</span></div>
-            <h3>Australian Window Covering</h3>
-            <p>Window furnishings brand showcasing blinds, shutters and curtains, with clean product pages and an easy measure-and-quote enquiry flow.</p>
-            <a href="https://australianwindowcovering.com.au/" class="project-link" target="_blank">Visit Site <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="australia">
-          <div class="project-img">
-            <img src="images/ozroller.png" alt="Ozroller website" />
-            <span class="project-badge new">New</span>
-          </div>
-          <div class="project-info">
-            <div class="project-tags"><span>WordPress</span><span>Responsive</span><span>🇦🇺</span></div>
-            <h3>Ozroller</h3>
-            <p>Roller shutters and blinds website for an Australian business, with product range pages and conversion-focused quote forms.</p>
-            <a href="https://ozroller.com.au/" class="project-link" target="_blank">Visit Site <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="australia">
-          <div class="project-img">
-            <img src="images/protek.png" alt="Protek Shutters and Blinds website" />
-            <span class="project-badge new">New</span>
-          </div>
-          <div class="project-info">
-            <div class="project-tags"><span>WordPress</span><span>Custom Theme</span><span>Figma</span></div>
-            <h3>Protek Shutters &amp; Blinds</h3>
-            <p>Custom WordPress theme built section by section from Figma — no page builders, scoped BEM classes and reusable template parts.</p>
-            <a href="https://protekshutters.com.au/" class="project-link" target="_blank">Visit Site <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-          </div>
-        </article>
-
-        <!-- ===== EXISTING PROJECTS ===== -->
-        <article class="project-card" data-category="business">
-          <div class="project-img"><img src="images/shroomsaba.png" alt="Shroomsabha" /></div>
-          <div class="project-info">
-            <div class="project-tags"><span>WordPress</span><span>Event</span></div>
-            <h3>Shroomsabha</h3>
-            <p>An eco-conscious festival in Wayanad celebrating fungi through workshops, foraging, art and music.</p>
-            <a href="https://shroomsabha.com/" class="project-link" target="_blank">Visit Site <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="business">
-          <div class="project-img"><img src="images/houseoftamiriki.png" alt="House of Tamariki" /></div>
-          <div class="project-info">
-            <div class="project-tags"><span>WordPress</span><span>Education</span></div>
-            <h3>House of Tamariki</h3>
-            <p>A nurturing Bangalore preschool focused on sensory-based learning inspired by Montessori and Reggio Emilia.</p>
-            <a href="https://houseoftamariki.com/" class="project-link" target="_blank">Visit Site <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="ecommerce">
-          <div class="project-img"><img src="images/lakxfashion.png" alt="Lakx Fashion" /></div>
-          <div class="project-info">
-            <div class="project-tags"><span>WooCommerce</span><span>Jewellery</span></div>
-            <h3>Lakx Fashion</h3>
-            <p>Online fashion jewellery store with elegant necklace sets, earrings and bracelets blending tradition and modern style.</p>
-            <a href="https://lakxfashion.com/" class="project-link" target="_blank">Visit Site <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="ecommerce">
-          <div class="project-img"><img src="images/humble jo.png" alt="Humble Jo" /></div>
-          <div class="project-info">
-            <div class="project-tags"><span>E-commerce</span><span>Food</span></div>
-            <h3>Humble Jo</h3>
-            <p>Premium ice cream brand offering rich, natural flavours crafted with pure ingredients.</p>
-            <a href="https://humblejo.com/" class="project-link" target="_blank">Visit Site <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="ecommerce">
-          <div class="project-img"><img src="images/fitnativ.png" alt="Fitnativ" /></div>
-          <div class="project-info">
-            <div class="project-tags"><span>E-commerce</span><span>Wellness</span></div>
-            <h3>Fitnativ</h3>
-            <p>Wellness and nutrition brand selling natural products for gut health, weight management and healthy living.</p>
-            <a href="https://fitnativ.in/" class="project-link" target="_blank">Visit Site <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="ecommerce">
-          <div class="project-img"><img src="images/nuvibe.png" alt="Nuvibe Fashion" /></div>
-          <div class="project-info">
-            <div class="project-tags"><span>E-commerce</span><span>Fashion</span></div>
-            <h3>Nuvibe Fashion</h3>
-            <p>Modern fashion brand offering trendy, stylish clothing designed for everyday comfort and confidence.</p>
-            <a href="https://www.nuvibefashion.com/" class="project-link" target="_blank">Visit Site <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="business">
-          <div class="project-img"><img src="images/hotellavish.png" alt="Hotel Lavish" /></div>
-          <div class="project-info">
-            <div class="project-tags"><span>WordPress</span><span>Hospitality</span></div>
-            <h3>Hotel Lavish</h3>
-            <p>Premium luxury stays with elegant comfort and exceptional hospitality experiences.</p>
-            <a href="https://hotellavish.com/" class="project-link" target="_blank">Visit Site <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="business">
-          <div class="project-img"><img src="images/reliable.png" alt="Reliable Network" /></div>
-          <div class="project-info">
-            <div class="project-tags"><span>WordPress</span><span>IT Services</span><span>🇬🇧</span></div>
-            <h3>Reliable Network</h3>
-            <p>UK IT services provider specialising in networking, support and security solutions.</p>
-            <a href="https://reliablenetwork.co.uk/" class="project-link" target="_blank">Visit Site <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="business">
-          <div class="project-img"><img src="images/Esourceofs.png" alt="Esourceofs" /></div>
-          <div class="project-info">
-            <div class="project-tags"><span>WordPress</span><span>Industrial</span></div>
-            <h3>Esourceofs</h3>
-            <p>Global industrial supply company providing oilfield, marine and engineering equipment solutions.</p>
-            <a href="https://esourceofs.com/" class="project-link" target="_blank">Visit Site <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="business">
-          <div class="project-img"><img src="images/wagleads.png" alt="Wagleads" /></div>
-          <div class="project-info">
-            <div class="project-tags"><span>WordPress</span><span>Marketing</span></div>
-            <h3>Wagleads</h3>
-            <p>Digital marketing platform helping businesses generate quality leads and grow online.</p>
-            <a href="https://wagleads.com/" class="project-link" target="_blank">Visit Site <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="business">
-          <div class="project-img"><img src="images/magicwave.png" alt="MagicWave Cloud" /></div>
-          <div class="project-info">
-            <div class="project-tags"><span>Web</span><span>Cloud</span></div>
-            <h3>MagicWave Cloud</h3>
-            <p>Platform offering custom cloud solutions and IT services for businesses.</p>
-            <a href="https://www.magicwave.cloud/" class="project-link" target="_blank">Visit Site <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="business">
-          <div class="project-img"><img src="images/ibc.png" alt="Information Portal" /></div>
-          <div class="project-info">
-            <div class="project-tags"><span>Web App</span><span>Portal</span></div>
-            <h3>Information Portal</h3>
-            <p>Easy access to schemes across Banking, NGOs, Social Welfare, Agriculture and more.</p>
-            <a href="https://app.leaperx.com/" class="project-link" target="_blank">Visit Site <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="business">
-          <div class="project-img"><img src="images/umrah.png" alt="Ready For Umrah" /></div>
-          <div class="project-info">
-            <div class="project-tags"><span>WordPress</span><span>Travel</span></div>
-            <h3>Ready For Umrah</h3>
-            <p>Tailored Umrah packages with end-to-end travel support.</p>
-            <a href="https://readyforumrah.com/" class="project-link" target="_blank">Visit Site <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="business">
-          <div class="project-img"><img src="images/standout.png" alt="Standout Tech" /></div>
-          <div class="project-info">
-            <div class="project-tags"><span>WordPress</span><span>Consultancy</span></div>
-            <h3>Standout Tech</h3>
-            <p>Tech consultancy providing recruitment and IT solutions for business growth.</p>
-            <a href="https://standout-tech.com/" class="project-link" target="_blank">Visit Site <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="business">
-          <div class="project-img"><img src="images/sereno.png" alt="Sereno Melides" /></div>
-          <div class="project-info">
-            <div class="project-tags"><span>WordPress</span><span>Automation</span></div>
-            <h3>Sereno Melides</h3>
-            <p>Business automation platform streamlining process management and efficiency.</p>
-            <a href="https://serenomelides.com/" class="project-link" target="_blank">Visit Site <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-          </div>
-        </article>
-
-      </div>
-
-      <div class="view-more-wrap" data-aos="fade-up">
-        <button class="btn btn-outline" id="viewMoreBtn">View More <i class="fa-solid fa-chevron-down"></i></button>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= EXPERIENCE ================= -->
-  <section class="section experience" id="experience">
-    <div class="container">
-      <div class="section-head" data-aos="fade-up">
-        <span class="section-tag">My journey</span>
-        <h2 class="section-title">Work <span class="gradient-text">Experience</span></h2>
-      </div>
-
-      <div class="timeline">
-        <div class="timeline-line"><div class="timeline-progress" id="timelineProgress"></div></div>
-
-        <div class="timeline-item" data-aos="fade-up">
-          <div class="timeline-dot current"></div>
-          <div class="timeline-card">
-            <div class="timeline-top">
-              <span class="timeline-date"><i class="fa-regular fa-calendar"></i> Dec 2025 – Present</span>
-              <span class="timeline-badge">Current</span>
+        <div class="heroContainer">
+            <div class="bannerTitle">I'M<span class="heroName">&nbsp;&nbsp;ANAGHA K</span></div>
+            <div class="bannerSubtitle">Software Engineer</div>
+            <div class="buttonContainer">
+                <div class="primaryBtnwrapper"><a href="#ContactMe" class="primaryButton">Contact Me</a></div>
+                <div class="primaryBtnwrapper"><a href="images/Anagha-K-Resume.pdf" class="primaryButton" target="_blank">Download CV</a></div>
             </div>
-            <h3>Freelance Web Developer</h3>
-            <h4><i class="fa-solid fa-building"></i> Creatox Designs &amp; Independent Clients · Remote</h4>
-            <p>I partner with agencies and businesses to build and maintain responsive, high-performance websites. I own the full process — requirement gathering, client communication, Figma-to-code implementation and deployment.</p>
-            <ul>
-              <li>Hand-code custom WordPress themes from Figma with no page builders, using reusable template parts and scoped BEM-style CSS.</li>
-              <li>Delivered sites for Australian clients including Mobile Framing, Protek Shutters &amp; Blinds, Australian Window Covering and Ozroller.</li>
-              <li>Built multi-step quote forms with Gravity Forms (conditional steps, file uploads, captcha).</li>
-              <li>Focus on clean code, cross-browser compatibility, performance and responsive design.</li>
-            </ul>
-            <div class="timeline-tech"><span>WordPress</span><span>PHP</span><span>JavaScript</span><span>React</span><span>Figma</span><span>Gravity Forms</span></div>
-          </div>
         </div>
-
-        <div class="timeline-item" data-aos="fade-up">
-          <div class="timeline-dot"></div>
-          <div class="timeline-card">
-            <div class="timeline-top">
-              <span class="timeline-date"><i class="fa-regular fa-calendar"></i> Jun 2025 – Dec 2025</span>
-            </div>
-            <h3>Software Engineer</h3>
-            <h4><i class="fa-solid fa-building"></i> Nuventure Connect HQ · Kochi</h4>
-            <p>Developed and maintained modern web solutions focused on WordPress development, website customisation and performance optimisation.</p>
-            <ul>
-              <li>Built responsive interfaces with HTML, CSS, JavaScript, PHP and WordPress.</li>
-              <li>Certified in <em>AI Automation: Build LLM Apps &amp; AI-Agents with n8n &amp; APIs</em>; built API integrations and AI-driven workflows.</li>
-              <li>Collaborated in agile teams using Git.</li>
-            </ul>
-            <div class="timeline-tech"><span>WordPress</span><span>PHP</span><span>n8n</span><span>APIs</span><span>Git</span></div>
-          </div>
         </div>
-
-        <div class="timeline-item" data-aos="fade-up">
-          <div class="timeline-dot"></div>
-          <div class="timeline-card">
-            <div class="timeline-top">
-              <span class="timeline-date"><i class="fa-regular fa-calendar"></i> May 2023 – Jun 2025</span>
-            </div>
-            <h3>Junior Software Developer</h3>
-            <h4><i class="fa-solid fa-building"></i> Cloud Echo Systems Pvt Ltd · Mattanur, Kannur</h4>
-            <p>Two years of front-end development building dynamic, responsive web applications.</p>
-            <ul>
-              <li>Turned Figma prototypes into functional code with HTML, CSS, JavaScript, React, WordPress and PHP.</li>
-              <li>Automated infrastructure deployment using AWS.</li>
-              <li>Used Git and Jira for version control and project management.</li>
-            </ul>
-            <div class="timeline-tech"><span>React</span><span>WordPress</span><span>PHP</span><span>AWS</span><span>Jira</span></div>
-          </div>
-        </div>
-
-        <div class="timeline-item" data-aos="fade-up">
-          <div class="timeline-dot"></div>
-          <div class="timeline-card">
-            <div class="timeline-top">
-              <span class="timeline-date"><i class="fa-regular fa-calendar"></i> Nov 2022 – Apr 2023</span>
-            </div>
-            <h3>Python Intern</h3>
-            <h4><i class="fa-solid fa-building"></i> iROID Technologies · Palarivattom, Ernakulam</h4>
-            <p>Six-month internship gaining hands-on experience in Python and Django — building web apps, creating RESTful APIs and managing databases on real-world projects.</p>
-            <div class="timeline-tech"><span>Python</span><span>Django</span><span>REST APIs</span><span>MySQL</span></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= EDUCATION ================= -->
-  <section class="section education" id="education">
+    </container>
+</div> 
+   <section class="aboutSection" id="about">
     <div class="container">
-      <div class="section-head" data-aos="fade-up">
-        <span class="section-tag">Academics</span>
-        <h2 class="section-title"><span class="gradient-text">Education</span></h2>
-      </div>
+        <div class="sectionTitle Skillstitle" data-aos="fade-up">
+            About Me
+        </div>
+        <div class="aboutContainer" data-aos="fade-up">
+            <!-- <div class="line"></div> -->
+            <div class="aboutSectionImage"><img src="images/20250518_180855.jpg" class="aboutImage" alt="my photo"></div>
+        <div class="sectionContent">
+            I am a passionate and detail-oriented Software Engineer specializing in front-end technologies and modern web development. I hold a BCA and MCA from Kannur University and have strong skills in building responsive, user-friendly, and scalable web applications using HTML, CSS, JavaScript, React, WordPress, and PHP.
 
-      <div class="edu-grid">
-        <div class="edu-card" data-aos="flip-left">
-          <div class="edu-icon"><i class="fa-solid fa-graduation-cap"></i></div>
-          <span class="edu-year">2020 – 2022</span>
-          <h3>Master of Computer Applications</h3>
-          <p>Information Technology Education Centre, Dr Janaki Ammal Campus, Palayad — Kannur University</p>
+Currently, I work as a freelance web developer, collaborating with agencies and clients to develop high-quality websites and custom web solutions. Previously, I worked as a Software Engineer at Nuventure Connect, where I focused on developing dynamic web applications and improving user experiences through clean and maintainable code. Before that, I worked as a Junior Software Developer at Cloud Echo Systems, gaining hands-on experience in front-end development and WordPress projects. I also completed a 6-month internship in Python and Django at iROID Technologies, which helped me build a strong foundation in web development.
+            <br><br>My expertise also includes AWS, Git, and Jira, which I use to build efficient and scalable digital solutions. As a dedicated and adaptable professional, I continuously strive to stay updated with emerging technologies and improve my technical skills. My long-term goal is to grow into a full-stack developer role, combining front-end expertise with back-end development knowledge to create complete digital solutions.
         </div>
-        <div class="edu-card" data-aos="flip-left" data-aos-delay="100">
-          <div class="edu-icon"><i class="fa-solid fa-laptop-code"></i></div>
-          <span class="edu-year">2017 – 2020</span>
-          <h3>Bachelor of Computer Applications</h3>
-          <p>Sibga Institute of Advanced Studies, Irikkur — Kannur University</p>
         </div>
-        <div class="edu-card" data-aos="flip-left" data-aos-delay="200">
-          <div class="edu-icon"><i class="fa-solid fa-book-open"></i></div>
-          <span class="edu-year">2015 – 2017</span>
-          <h3>Higher Secondary (Plus Two)</h3>
-          <p>Mambaram Higher Secondary School, Kannur</p>
-        </div>
-        <div class="edu-card" data-aos="flip-left" data-aos-delay="300">
-          <div class="edu-icon"><i class="fa-solid fa-school"></i></div>
-          <span class="edu-year">2014 – 2015</span>
-          <h3>SSLC</h3>
-          <p>Mambaram Higher Secondary School, Kannur</p>
-        </div>
-      </div>
+        
     </div>
-  </section>
-
-  <!-- ================= CONTACT ================= -->
-  <section class="section contact" id="ContactMe">
-    <div class="container">
-      <div class="section-head" data-aos="fade-up">
-        <span class="section-tag">Let's talk</span>
-        <h2 class="section-title">Contact <span class="gradient-text">Me</span></h2>
-        <p class="section-desc">Have a project in mind or need a developer for your agency? I'd love to hear from you.</p>
-      </div>
-
-      <div class="contact-grid">
-        <a href="mailto:anagha1720@gmail.com" class="contact-card" data-aos="fade-up">
-          <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
-          <h3>Email</h3>
-          <p>anagha1720@gmail.com</p>
-        </a>
-        <a href="tel:+918139036716" class="contact-card" data-aos="fade-up" data-aos-delay="100">
-          <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
-          <h3>Phone</h3>
-          <p>+91 81390 36716</p>
-        </a>
-        <div class="contact-card" data-aos="fade-up" data-aos-delay="200">
-          <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
-          <h3>Location</h3>
-          <p>Kannur, Kerala, India</p>
+   </section>
+   <section class="Skills" id="skills">
+        <div class="container">
+            <div class="sectionTitle Skillstitle" data-aos="fade-up">My Skills</div>
+            <div class="SkillsSectionContainer" data-aos="fade-up">
+                <div class="SkillCard">
+                    <div class="SkillImgWrapper"><img src="images/html-5.png" class="SkillIcon" alt="HTML icon"></div>
+                    <div class="SkillName">HTML</div>
+                </div>
+                <div class="SkillCard">
+                    <div class="SkillImgWrapper"><img src="images/css-3 (1).png" class="SkillIcon" alt="CSS icon"></div>
+                    <div class="SkillName">CSS</div>
+                </div>
+                <div class="SkillCard">
+                    <div class="SkillImgWrapper"><img src="images/js.png" class="SkillIcon" alt="JS icon"></div>
+                    <div class="SkillName">JavaScript</div>
+                </div>
+                <div class="SkillCard">
+                    <div class="SkillImgWrapper"><img src="images/react.png" class="SkillIcon" alt="ReactJS icon"></div>
+                    <div class="SkillName">React Js</div>
+                </div>
+                <div class="SkillCard">
+                    <div class="SkillImgWrapper"><img src="images/php.png" class="SkillIcon" alt="PHP icon"></div>
+                    <div class="SkillName">PHP</div>
+                </div>
+                <div class="SkillCard">
+                    <div class="SkillImgWrapper"><img src="images/wordpress (1).png" class="SkillIcon" alt="wordpress icon"></div>
+                    <div class="SkillName">Wordpress</div>
+                </div>
+                <div class="SkillCard">
+                    <div class="SkillImgWrapper"><img src="images/python.png" class="SkillIcon" alt="python icon"></div>
+                    <div class="SkillName">Python</div>
+                </div>
+                <div class="SkillCard">
+                    <div class="SkillImgWrapper"><img src="images/git (2).png" class="SkillIcon" alt="git icon"></div>
+                    <div class="SkillName">Git Source<br> Conrol</div>
+                </div>
+                <div class="SkillCard">
+                    <div class="SkillImgWrapper"><img src="images/figma.png" class="SkillIcon" alt="figma icon"></div>
+                    <div class="SkillName">Figma</div>
+                </div>
+                <div class="SkillCard">
+                    <div class="SkillImgWrapper"><img src="images/jira (1).png" class="SkillIcon" alt="jira icon"></div>
+                    <div class="SkillName">Jira</div>
+                </div>
+                <div class="SkillCard">
+                    <div class="SkillImgWrapper"><img src="images/mysql.png" class="SkillIcon" alt="mysql icon"></div>
+                    <div class="SkillName">MySql</div>
+                </div>
+                <div class="SkillCard">
+                    <div class="SkillImgWrapper"><img src="images/django.png" class="SkillIcon" alt="mysql icon"></div>
+                    <div class="SkillName">Django</div>
+                </div>
+                <div class="SkillCard">
+                    <div class="SkillImgWrapper"><img src="images/Amazon_Web_Services-Logo.wine.png" class="SkillIcon" alt="mysql icon"></div>
+                    <div class="SkillName">Aws Server</div>
+                </div>
+                <div class="SkillCard">
+                    <div class="SkillImgWrapper"><img src="images/cms.png" class="SkillIcon" alt="mysql icon"></div>
+                    <div class="SkillName">Content Management<br> System</div>
+                </div>
+                <div class="SkillCard">
+                    <div class="SkillImgWrapper"><img src="images/Visual Studio Code (VS Code).png" class="SkillIcon" alt="mysql icon"></div>
+                    <div class="SkillName">Visual Studio<br> Code</div>
+                </div>
+            </div>
+            <div class="SkillsBgImgWrapper"><img src="images/Group 1 (6).png" class="SkillsBgImg" alt="SkillsBackground"></div>
         </div>
-      </div>
+    </section>
+    <section class="Projects" id="portfolio">
+        <div class="container">
+            <div class="sectionTitle Skillstitle" data-aos="fade-up">Portfolio</div>
+            <div class="ProjectsContainer" data-aos="fade-up">
+                <div class="ProjectCard">
+                    <div class="ProjectImageWrapper">
+                        <img src="images/shroomsaba.png" class="ProjectImage" alt="ProjectImage">
+                    </div>
+                    <div class="ProjectInfoWrapper">
+                        <div class="ProjectName">Shroomsaba</div>
+                        <div class="ProjectDetails">An eco-conscious festival in Wayanad celebrating fungi through workshops, foraging, art, and music, promoting sustainability and local artisan support</div>
+                        <div class="SeeMoreButtonWrapper">
+                            <a href="https://shroomsabha.com/" class="SeeMoreBtn" target="_blank">See More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="ProjectCard">
+                    <div class="ProjectImageWrapper">
+                        <img src="images/houseoftamiriki.png" class="ProjectImage" alt="ProjectImage">
+                    </div>
+                    <div class="ProjectInfoWrapper">
+                        <div class="ProjectName">House of tamariki</div>
+                        <div class="ProjectDetails">A nurturing preschool in Bangalore focused on sensory-based learning and holistic child development inspired by Montessori and Reggio Emilia methods.</div>
+                        <div class="SeeMoreButtonWrapper">
+                            <a href="https://houseoftamariki.com/" class="SeeMoreBtn" target="_blank">See More</a>
+                        </div>
+                    </div>
+                </div>
+               
+                <div class="ProjectCard">
+                    <div class="ProjectImageWrapper">
+                        <img src="images/magicwave.png" class="ProjectImage" alt="ProjectImage">
+                    </div>
+                    <div class="ProjectInfoWrapper">
+                        <div class="ProjectName">MagicWave Cloud</div>
+                        <div class="ProjectDetails">A platform offering custom cloud solutions and IT services for businesses.</div>
+                        <div class="ViewMoreButtonWrapper">
+                            <a href="https://www.magicwave.cloud/" class="SeeMoreBtn" target="_blank">See More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="ProjectCard">
+                    <div class="ProjectImageWrapper">
+                        <img src="images/ibc.png" class="ProjectImage" alt="ProjectImage">
+                    </div>
+                    <div class="ProjectInfoWrapper">
+                        <div class="ProjectName">Information Portal</div>
+                        <div class="ProjectDetails">This portal offers easy access to a variety of schemes across categories like Banking, NGOs, Social Welfare, Agriculture, and more.</div>
+                        <div class="SeeMoreButtonWrapper">
+                            <a href="https://app.leaperx.com/" class="SeeMoreBtn" target="_blank">See More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="ProjectCard">
+                    <div class="ProjectImageWrapper">
+                        <img src="images/umrah.png" class="ProjectImage" alt="ProjectImage">
+                    </div>
+                    <div class="ProjectInfoWrapper">
+                        <div class="ProjectName">Ready For Umrah</div>
+                        <div class="ProjectDetails">Tailored Umrah packages with end-to-end travel support.</div>
+                        <div class="SeeMoreButtonWrapper">
+                            <a href="https://readyforumrah.com/" class="SeeMoreBtn" target="_blank">See More</a>
+                        </div>
+                    </div>
+                </div>
+                 <div class="ProjectCard">
+                    <div class="ProjectImageWrapper">
+                        <img src="images/standout.png" class="ProjectImage" alt="ProjectImage">
+                    </div>
+                    <div class="ProjectInfoWrapper">
+                        <div class="ProjectName">Standout Tech</div>
+                        <div class="ProjectDetails">A tech consultancy providing recruitment and IT solutions for business growth.</div>
+                        <div class="SeeMoreButtonWrapper">
+                            <a href="https://standout-tech.com/" class="SeeMoreBtn" target="_blank">See More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="ProjectCard">
+                    <div class="ProjectImageWrapper">
+                        <img src="images/sereno.png" class="ProjectImage" alt="ProjectImage">
+                    </div>
+                    <div class="ProjectInfoWrapper">
+                        <div class="ProjectName">Sereno Melides</div>
+                        <div class="ProjectDetails">A business automation platform streamlining process management and efficiency.</div>
+                        <div class="SeeMoreButtonWrapper">
+                            <a href="https://serenomelides.com/" class="SeeMoreBtn" target="_blank">See More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="ProjectCard">
+                    <div class="ProjectImageWrapper">
+                        <img src="images/reliable.png" class="ProjectImage" alt="ProjectImage">
+                    </div>
+                    <div class="ProjectInfoWrapper">
+                        <div class="ProjectName">Reliable Network</div>
+                        <div class="ProjectDetails">An IT services provider specializing in networking, support, and security solutions.</div>
+                        <div class="SeeMoreButtonWrapper">
+                            <a href="https://reliablenetwork.co.uk/" class="SeeMoreBtn" target="_blank">See More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="ProjectCard">
+                    <div class="ProjectImageWrapper">
+                        <img src="images/lakxfashion.png" class="ProjectImage" alt="ProjectImage">
+                    </div>
+                    <div class="ProjectInfoWrapper">
+                        <div class="ProjectName">Lakx Fashion</div>
+                        <div class="ProjectDetails">Lakx Fashion is an online fashion jewellery store offering elegant, trend-inspired necklace sets, earrings, bracelets, and accessories designed to blend traditional charm with modern style.</div>
+                        <div class="SeeMoreButtonWrapper">
+                            <a href="https://lakxfashion.com/
+                            " class="SeeMoreBtn" target="_blank">See More</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="ProjectCard">
+                    <div class="ProjectImageWrapper">
+                        <img src="images/hotellavish.png" class="ProjectImage" alt="ProjectImage">
+                    </div>
+                    <div class="ProjectInfoWrapper">
+                        <div class="ProjectName">Hotel Lavish</div>
+                        <div class="ProjectDetails">Lavish Hotels offers premium luxury stays with elegant comfort and exceptional hospitality experiences.</div>
+                        <div class="SeeMoreButtonWrapper">
+                            <a href="https://hotellavish.com/" class="SeeMoreBtn" target="_blank">See More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="ProjectCard">
+                    <div class="ProjectImageWrapper">
+                        <img src="images/humble jo.png" class="ProjectImage" alt="ProjectImage">
+                    </div>
+                    <div class="ProjectInfoWrapper">
+                        <div class="ProjectName">Humble Jo</div>
+                        <div class="ProjectDetails">Humble Jo is a premium ice cream brand offering rich, natural flavours crafted with pure ingredients and authentic taste.</div>
+                        <div class="SeeMoreButtonWrapper">
+                            <a href="https://humblejo.com/" class="SeeMoreBtn" target="_blank">See More</a>
+                        </div>
+                    </div>
+                </div>
+               
+                <div class="ProjectCard">
+                    <div class="ProjectImageWrapper">
+                        <img src="images/wagleads.png" class="ProjectImage" alt="ProjectImage">
+                    </div>
+                    <div class="ProjectInfoWrapper">
+                        <div class="ProjectName">Wagleads</div>
+                        <div class="ProjectDetails">Wag Leads is a digital marketing platform that helps businesses generate quality leads and grow their online presence.</div>
+                        <div class="SeeMoreButtonWrapper">
+                            <a href="https://wagleads.com/" class="SeeMoreBtn" target="_blank">See More</a>
+                        </div>
+                    </div>
+                </div>
+                
+                
+                
+                <div class="ProjectCard">
+                    <div class="ProjectImageWrapper">
+                        <img src="images/fitnativ.png" class="ProjectImage" alt="ProjectImage">
+                    </div>
+                    <div class="ProjectInfoWrapper">
+                        <div class="ProjectName">Fitnativ</div>
+                        <div class="ProjectDetails">Fitnativ is a wellness and nutrition brand offering natural health products designed to support gut health, weight management, and healthy living.</div>
+                        <div class="SeeMoreButtonWrapper">
+                            <a href="https://fitnativ.in/" class="SeeMoreBtn" target="_blank">See More</a>
+                        </div>
+                    </div>
+                </div>
+                
+                 <div class="ProjectCard">
+                    <div class="ProjectImageWrapper">
+                        <img src="images/nuvibe.png" class="ProjectImage" alt="ProjectImage">
+                    </div>
+                    <div class="ProjectInfoWrapper">
+                        <div class="ProjectName">Nuvibe Fashion</div>
+                        <div class="ProjectDetails">NuVibe Fashion is a modern fashion brand offering trendy and stylish clothing designed for everyday comfort and confidence.</div>
+                        <div class="ViewMoreButtonWrapper">
+                            <a href="https://www.nuvibefashion.com/" class="SeeMoreBtn" target="_blank">See More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="ProjectCard">
+                    <div class="ProjectImageWrapper">
+                        <img src="images/Esourceofs.png" class="ProjectImage" alt="ProjectImage">
+                    </div>
+                    <div class="ProjectInfoWrapper">
+                        <div class="ProjectName">Esourceofs</div>
+                        <div class="ProjectDetails">Esource OFS is a global industrial supply company providing oilfield, marine, and engineering equipment solutions for energy and industrial sectors.</div>
+                        <div class="SeeMoreButtonWrapper">
+                            <a href="https://esourceofs.com/" class="SeeMoreBtn" target="_blank">See More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="ViewMoreButtonWrapper" data-aos="fade-up">
+            <button class="ViewMoreProjectsBtn">View More</button>
+            </div>
+        </div>
+    </section>
+    <section class="experience">
+        <div class="container">
+            <div class="sectionTitle experienceTitle" data-aos="fade-up">Experience</div>
+            <div class="experienceWrapper" data-aos="fade-up">
+                <div class="year">2026</div>
+                    <div class="content">
+                        <div class="ExperienceBullet"></div>
+                        <div class="jobTitle"> Freelancing</div> 
+                        <div class="joblocation"> Creatox Designs</div>
+                        <div class="experienceMonth">Dec 2025 - Present</div>
+                        <div class="jobDescription">As a Freelance Software Developer, I work with clients to build and maintain responsive, high-performance websites tailored to their business needs. My expertise includes WordPress, PHP, HTML, CSS, JavaScript, and React.js, allowing me to create modern, scalable, and user-friendly web solutions.
 
-      <div class="socials" data-aos="fade-up">
-        <a href="https://www.linkedin.com/in/anagha-k-04b04a253/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-        <a href="https://api.whatsapp.com/send?phone=918139036716" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
-        <a href="https://github.com/Anaghak17" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-        <a href="mailto:anagha1720@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
-      </div>
-    </div>
-  </section>
+I handle the complete development process, from requirement gathering and client communication to design implementation and deployment. I focus on delivering clean, optimized code, ensuring cross-browser compatibility, website performance, and responsive design across devices. I also collaborate with designers to convert Figma designs into fully functional websites while maintaining attention to detail and a strong user-focused approach.</div>
 
-  <!-- ================= FOOTER ================= -->
-  <footer class="footer">
-    <div class="container footer-inner">
-      <a href="#home" class="logo">Anagha<span>.</span></a>
-      <p>&copy; <span id="year"></span> Anagha K. Designed &amp; built with <i class="fa-solid fa-heart"></i></p>
-    </div>
-  </footer>
+                    </div>
+                </div>
+            <div class="experienceWrapper" data-aos="fade-up">
+                <div class="year">2025</div>
+                    <div class="content">
+                        <div class="ExperienceBullet"></div>
+                        <div class="jobTitle"> Software Enineer</div> 
+                        <div class="joblocation"> Nuventure Connect HQ , Cochin</div>
+                        <div class="experienceMonth">June 2025 - Dec 2025</div>
+                        <div class="jobDescription">As a Software Engineer at Nuventure Connect, I worked on developing and maintaining modern web solutions with a focus on WordPress development, website customization, and performance optimization. My role involved building responsive and user-friendly interfaces using HTML, CSS, JavaScript, PHP, and WordPress while ensuring seamless functionality across devices and browsers.
 
-  <a href="#home" class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
+In addition to web development, I expanded my expertise in AI automation and workflow optimization through my certification in AI Automation: Build LLM Apps & AI-Agents with n8n & APIs. I gained hands-on experience in integrating APIs, building AI-driven workflows, and leveraging no-code/low-code tools like n8n to streamline processes and improve efficiency. I collaborated with teams using Git and agile methodologies to deliver scalable and high-quality solutions.</div>
 
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
-  <script src="script.js"></script>
+                    </div>
+                </div>
+            <div class="experienceWrapper" data-aos="fade-up">
+                <div class="year">2025</div>
+                    <div class="content">
+                        <div class="ExperienceBullet"></div>
+                        <div class="jobTitle"> Junior Software Developer </div> 
+                        <div class="joblocation"> Cloudecho Systems pvt ltd , Mattanur,Kannur</div>
+                        <div class="experienceMonth">May 2023 - June 2025</div>
+                        <div class="jobDescription">As a junior software developer with 2 year of experience at Cloud Echo Systems, I specialize in front-end development. My expertise includes building dynamic, responsive web applications using HTML, CSS, JavaScript, React, WordPress, and PHP.
+
+                            I focus on creating seamless user interfaces, ensuring cross-platform compatibility, and optimizing website performance. I have collaborated with designers to transform Figma prototypes into functional code, automated infrastructure deployment using AWS, and leveraged tools like Git and Jira for efficient version control and project management. My approach is detail-oriented and user-focused, ensuring scalable and high-quality solutions.</div>
+
+                    </div>
+                </div>
+                <div class="experienceWrapper" data-aos="fade-up">
+                    <div class="year">2023</div>
+                        <div class="content">
+                            <div class="ExperienceBullet"></div>
+                            <div class="jobTitle"> Python Intern</div> 
+                            <div class="joblocation"> Iroid Technologies , Palarivattom Ernakulam</div>
+                            <div class="experienceMonth">Nov 2022 - April 2023</div>
+                            <div class="jobDescription">I completed a 6-month internship at iROID Technologies, where I gained practical experience in Python and Django development. During my time there, I was involved in building and optimizing web applications, creating RESTful APIs, and managing databases. This role allowed me to develop a solid understanding of backend development and improve my skills in debugging and deploying scalable solutions. It was a valuable opportunity to work on real-world projects and contribute to the team’s goals.
+    
+                        </div>
+                    </div>
+            </div>
+            </div>
+    
+    </section>
+    <div class="EducationBgImgWrapper"><img src="images/Group 2 (2).png" class="EducationBgImage" alt="EducationBackground"></div>
+    <section class="Education">
+        <div class="container">
+            <div class="sectionTitle" data-aos="fade-up">Education</div>
+            <div class="EducationInfoWrapper">
+                <div class="EducationCard" data-aos="fade-right">
+                    <div class="Qualification">Master of Computer Applications</div>
+                    <div class="AcademicYear">2020-2022</div>
+                    <div class="Institute">Information Technology Education Center <br> Dr Janaki Ammal Campus , palayad <br> Kannur University</div>
+                    <div class="educationIconWrapper"><img src="images/education (1).png" class="educationIcon" alt="EducationIcon"></div>
+                </div>
+                <div class="EducationCard" data-aos="fade-left">
+                    <div class="Qualification">Bachelor of Computer Applications</div>
+                    <div class="AcademicYear">2017-2020</div>
+                    <div class="Institute">Sibga Institute of Advance Studies ,irikkur<br> Kannur University</div>
+                    <div class="educationIconWrapper"><img src="images/education (1).png" class="educationIcon" alt="EducationIcon"></div>
+                </div>
+                <div class="EducationCard" data-aos="fade-right">
+                    <div class="Qualification">Plus Two</div>
+                    <div class="AcademicYear">2015-2017</div>
+                    <div class="Institute">Mambaram Higher Secondary School , Kannur</div>
+                    <div class="educationIconWrapper"><img src="images/education (1).png" class="educationIcon" alt="EducationIcon"></div>
+                </div>
+                <div class="EducationCard" data-aos="fade-left">
+                    <div class="Qualification">S S L C</div>
+                    <div class="AcademicYear">2014-2015</div>
+                    <div class="Institute">Mambaram Higher Secondary School , Kannur</div>
+                    <div class="educationIconWrapper"><img src="images/education (1).png" class="educationIcon" alt="EducationIcon"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="ContactMe" id="ContactMe">
+        <div class="ContactTitleWrapper">
+            <div class="sectionTitle Contactmetitle" data-aos="fade-up">Contact Me</div>
+        </div>
+        <div class="container">
+            <div class="ContactContentWrapper" data-aos="fade-up">
+                <div class="EmailandPhoneWrapper">
+                <div class="ContactInfoCard">
+                    <div class="ContactIconWrapper"><img src="images/email.png" class="ContactIcon" alt="EmailIcon"></div>
+                    <div class="ContactMeContent">
+                        <a href="mailto:anagha1720@gmail.com">anagha1720@gmail.com</a>
+                      </div>
+                      
+                </div>
+                <div class="ContactInfoCard">
+                    <div class="ContactIconWrapper"><img src="images/telephone (6).png" class="ContactIcon" alt="PhoneIcon"></div>
+                    <div class="ContactMeContent">+91 8139036716</div>
+                </div>
+                </div>
+                <div class="ContactInfoCard">
+                    <div class="ContactIconWrapper"><img src="images/pin (1).png" class="ContactIcon" alt="LocationIcon"></div>
+                    <div class="ContactMeContent">Anaghalayam Kallayi Po Anjarakandy 670612 Kannur</div>
+                </div>
+            </div>            
+        </div>
+        <div class="SocialMediaWrapper" data-aos="fade-up">
+            <a href=https://www.linkedin.com/in/anagha-k-04b04a253/ class="SocialMediaBtn" target="_blank"><div class="SocialMediaIconWrapper"><img src="images/linkedin (1).png" class="SocialMediaIcon" alt="LinkedInIcon"></div></a>
+            <a href=https://api.whatsapp.com/send?phone=8139036716 class="SocialMediaBtn" target="_blank"><div class="SocialMediaIconWrapper"><img src="images/whatsapp (2).png" class="SocialMediaIcon" alt="WhatsappIcon"></div></a>
+            <a href=https://github.com/Anaghak17 class="SocialMediaBtn" target="_blank"><div class="SocialMediaIconWrapper"><img src="images/github.png" class="SocialMediaIcon" alt="GitIcon"></div></a>
+        </div>
+    </section>
+    <div id="footer"></div>
+    <script src="script.js"></script>
 </body>
 </html>
